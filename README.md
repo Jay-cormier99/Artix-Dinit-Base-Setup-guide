@@ -400,4 +400,3 @@ sudo pacman -Syyu
 
 - [Artix Linux installation wiki](https://wiki.artixlinux.org/Main/Installation)
 - [Artix Dinit documentation](https://wiki.artixlinux.org/Main/Dinit)
-- [Artix installation walkthrough](https://wiki.artixlinux.org/Main/InstallationWalkthrough)
